@@ -2,9 +2,9 @@
 
 Bienvenue dans mon dépôt GitHub consacré à mon apprentissage et à ma pratique d'**Excel**, dans le cadre de mon parcours vers le métier de **Data Analyst**.
 
-Ce repository regroupe mes exercices, travaux pratiques et mini-projets réalisés au cours d'un bootcamp structuré en trois sprints de 10 jours.
+Ce repository regroupe mes exercices, travaux pratiques et mini-projets réalisés au cours d'un bootcamp organisé en trois sprints.
 
-L'objectif est de développer progressivement mes compétences en manipulation, nettoyage, analyse et visualisation de données, tout en découvrant les outils avancés d'Excel.
+L'objectif est de développer progressivement mes compétences en manipulation, nettoyage, analyse, visualisation et automatisation des données.
 
 ---
 
@@ -12,22 +12,18 @@ L'objectif est de développer progressivement mes compétences en manipulation, 
 
 - Maîtriser les fonctionnalités fondamentales d'Excel.
 - Manipuler et analyser des jeux de données.
-- Automatiser le nettoyage et la transformation des données.
+- Nettoyer et transformer des données.
 - Construire des tableaux de bord interactifs.
 - Modéliser des données avec Power Pivot.
 - Créer des mesures analytiques avec DAX.
 - Automatiser des tâches avec VBA.
-- Développer une approche analytique orientée prise de décision.
+- Développer une approche analytique orientée vers la prise de décision.
 
 ---
 
 ## 🗂️ Organisation du bootcamp
 
-Le bootcamp est organisé en trois sprints :
-
 ### 🟢 Sprint 1 — Fondamentaux Excel (Jours 1 à 10)
-
-Découverte des fonctionnalités essentielles d'Excel.
 
 | Jour | Thématique |
 |---|---|
@@ -44,8 +40,6 @@ Découverte des fonctionnalités essentielles d'Excel.
 
 ### 🔵 Sprint 2 — Data Analysis avec Excel (Jours 11 à 20)
 
-Utilisation d'Excel pour rechercher, nettoyer, analyser et visualiser les données.
-
 | Jour | Thématique |
 |---|---|
 | J11 | RECHERCHEV |
@@ -59,29 +53,26 @@ Utilisation d'Excel pour rechercher, nettoyer, analyser et visualiser les donné
 | J19 | Tableau de bord interactif |
 | J20 | Analyse du jeu de données Superstore |
 
-### 🟣 Sprint 3 — Excel avancé (Jours 21 à 30)
+### 🟣 Sprint 3 — Excel avancé (Jours 21 à 26)
 
-Découverte des outils avancés pour transformer, modéliser et automatiser les données.
-
-| Jour | Thématique | Statut |
-|---|---|---|
-| J21 | Power Query | Réalisé |
-| J22 | Power Query | Réalisé |
-| J23 | Power Pivot et modélisation des données | Réalisé |
-| J24 | DAX et mesures analytiques | Réalisé |
-| J25 | Introduction à VBA et automatisation | Réalisé |
-| J26 | UserForms et gestion des ventes (CRUD) | Réalisé |
-| J27 à J30 | À venir | En attente |
+| Jour | Thématique |
+|---|---|
+| J21 | Power Query |
+| J22 | Power Query |
+| J23 | Power Pivot et modélisation des données |
+| J24 | DAX et mesures analytiques |
+| J25 | Introduction à VBA et automatisation |
+| J26 | UserForms et gestion des ventes (CRUD) |
 
 ---
 
 ## 🛠️ Technologies et outils utilisés
 
-- **Microsoft Excel / LibreOffice Calc** : manipulation et analyse des données.
+- **Excel / LibreOffice Calc** : manipulation et analyse des données.
 - **Power Query** : importation, nettoyage et transformation des données.
-- **Power Pivot** : modélisation et relations entre les tables.
-- **DAX** : création de mesures et indicateurs analytiques.
-- **VBA** : automatisation et création de formulaires interactifs.
+- **Power Pivot** : modélisation et gestion des relations entre les tables.
+- **DAX** : création de mesures et d'indicateurs analytiques.
+- **VBA** : automatisation des tâches et création de formulaires interactifs.
 - **Git & GitHub** : versionnement et documentation du travail.
 
 ---
@@ -111,12 +102,10 @@ Bootcamp_Excel_1/
 │   ├── day_23/
 │   └── day_24/
 │
-├── 05_VBA/
-│   ├── README.md
-│   ├── day_25/
-│   └── day_26/
-│
-└── 06_Projects/
+└── 05_VBA/
+    ├── README.md
+    ├── day_25/
+    └── day_26/
 ```
 
 Chaque section contient un README présentant les notions abordées et les compétences travaillées.
@@ -125,11 +114,9 @@ Chaque section contient un README présentant les notions abordées et les comp�
 
 ## 📈 Progression
 
-- [x] Sprint 1 — Fondamentaux Excel
-- [x] Sprint 2 — Data Analysis
-- [x] Sprint 3 — Jours 21 à 26
-- [ ] Sprint 3 — Jours 27 à 30
-- [ ] Projets pratiques complémentaires
+- [x] Sprint 1 — Fondamentaux Excel (J1 à J10)
+- [x] Sprint 2 — Data Analysis (J11 à J20)
+- [x] Sprint 3 — Excel avancé (J21 à J26)
 
 ---
 
@@ -137,6 +124,6 @@ Chaque section contient un README présentant les notions abordées et les comp�
 
 Construire une base solide en analyse de données avec Excel et développer une démarche analytique permettant de transformer des données brutes en informations utiles à la prise de décision.
 
-Ce dépôt sera enrichi au fur et à mesure de ma progression et de la réalisation de nouveaux projets.
+Ce dépôt présente mon apprentissage, ma progression et les compétences acquises à travers la pratique.
 
 **Learning by doing. 📊**
